@@ -2,7 +2,7 @@
 Nexus LangGraph — build one shared graph for reuse across requests.
 
 The graph is compiled once at startup and reused for all requests.
-Tenant isolation is enforced via state fields (tenant_id), not graph instances.
+Tenant isolation is enforced via state fields (tenant_id), not per-tenant graph instances.
 """
 from langgraph.graph             import StateGraph, START, END
 from langgraph.checkpoint.memory import MemorySaver
